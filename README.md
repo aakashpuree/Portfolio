@@ -2,7 +2,7 @@
 
 Personal portfolio for **Aakash Puri** ([@aakashpuree](https://github.com/aakashpuree)), a full-stack developer from Nepal building fast, expressive products across the stack.
 
-**Live:** [aakashpuree.vercel.app](https://aakashpuree.vercel.app)
+**Live:** [aakashpuree.com](https://aakashpuree.com)
 
 ---
 
@@ -138,7 +138,7 @@ VITE_WEB3FORMS_KEY=your-web3forms-access-key
 ### SEO after deploying
 
 1. Confirm the production URL matches the canonical URL in `index.html`.
-2. Submit `https://aakashpuree.vercel.app/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+2. Submit `https://aakashpuree.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
 3. Request indexing for the homepage. The existing `google-site-verification` meta tag is already in `index.html`.
 4. Re-test the share card with the Facebook Sharing Debugger and LinkedIn Post Inspector; both cache aggressively after a change.
 

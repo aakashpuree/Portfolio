@@ -126,7 +126,7 @@ export const faqs = [
   {
     question: 'How can I contact Aakash Puri?',
     answer:
-      'You can contact Aakash Puri through the contact form at aakashpuree.vercel.app, by WhatsApp at +977 9748848620, by email through the site form, or on LinkedIn at linkedin.com/in/aakashpuree.',
+      'You can contact Aakash Puri through the contact form at aakashpuree.com, by WhatsApp at +977 9748848620, by email through the site form, or on LinkedIn at linkedin.com/in/aakashpuree.',
   },
   {
     question: 'What technologies does Aakash Puri work with?',

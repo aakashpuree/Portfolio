@@ -1,4 +1,4 @@
-# Aakash Puri — Portfolio (https://aakashpuree.vercel.app/)
+# Aakash Puri — Portfolio (https://aakashpuree.com/)
 # All content on this site is public.
 
 User-agent: *
@@ -44,4 +44,4 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
-Sitemap: https://aakashpuree.vercel.app/sitemap.xml
+Sitemap: https://aakashpuree.com/sitemap.xml
